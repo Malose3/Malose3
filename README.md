@@ -1,10 +1,10 @@
 # Manuel López Serrano
 
-**Junior software development · React & TypeScript projects · AI-assisted development**
+**Gestión deportiva · Proyectos web y automatización con IA · Perfil tecnológico junior**
 
-I am moving from sports programme leadership into software development. I build practical projects with substantial AI assistance and am looking for my first professional software engineering role.
+Llevo casi diez años en la dirección técnica de un club de natación y estoy dando el paso al sector tecnológico. Conozco el trabajo de organizar grupos, atender a usuarios y resolver incidencias; mis proyectos parten de esas necesidades.
 
-My contribution starts with understanding a user's problem, choosing a manageable scope, guiding iterations and checking behaviour. I am developing my programming fundamentals and technical independence.
+Defino el alcance, priorizo cambios y pruebo los resultados. Utilizo IA para generar buena parte del código y apoyar las pruebas y la investigación de errores. Estoy reforzando mis fundamentos de programación y busco una primera oportunidad junior o colaboraciones pequeñas con revisión técnica, 100 % en remoto desde España.
 
 **[Start here: a five-minute project review](https://github.com/Malose3/Malose3/blob/main/REVIEWER_GUIDE.md)**
 
@@ -21,6 +21,8 @@ A project grounded in daily club operations: planning, attendance, competition c
 **[Watch the 15-second presentation](https://github.com/Malose3/swim-club-case-study/blob/main/media/presentacion-publica-segura.mp4)** · **[Technical review](https://github.com/Malose3/swim-club-case-study/blob/main/TECHNICAL_REVIEW.md)** · **[Case study](https://github.com/Malose3/swim-club-case-study)** · **[Runnable code](https://github.com/Malose3/swim-club-case-study/tree/main/examples/swim-times)**
 
 The presentation uses three reviewed still images; it is not an interactive demo. The full application, internal implementation and operational data remain private.
+
+**November 2026 update:** the private deployment record documents a scheduled sports-results review published on 18 November, with access checks and validation before marks can be added. The initial run returned partial results and added no marks. This is a dated project milestone, not a claim of complete data coverage or independently verified ongoing operation.
 
 ### 2. Claro — AI learning companion
 
@@ -60,7 +62,7 @@ Used with AI assistance. My public examples focus on a small number of inspectab
 
 ## Sobre mí
 
-Estoy en transición del ámbito deportivo al desarrollo de software. Busco mi primera oportunidad junior en un equipo donde pueda aportar conocimiento de procesos y necesidades de usuario, seguir aprendiendo y asumir responsabilidades técnicas de forma progresiva.
+Me interesan el soporte de aplicaciones, el acompañamiento a usuarios, las pruebas funcionales y la automatización de tareas con alcance claro. Mi experiencia profesional procede del deporte; los proyectos muestran mi transición hacia la tecnología.
 
 En mis proyectos defino necesidades, priorizo, dirijo iteraciones, pruebo resultados y detecto errores. El código, las pruebas y la documentación se desarrollan con apoyo importante de IA; estoy reforzando mi capacidad para comprenderlos y mantenerlos.
 
