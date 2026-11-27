@@ -1,9 +1,6 @@
 ### Hola, soy Manuel López Serrano
 
-[![Portfolio](https://img.shields.io/static/v1?label=Portfolio&message=malose3.github.io&color=c2412d&style=for-the-badge)](https://malose3.github.io/)
-[![CV PDF](https://img.shields.io/static/v1?label=CV&message=Descargar%20PDF&color=1b4d6e&style=for-the-badge)](https://malose3.github.io/assets/cv/CV-Manuel-Lopez-Serrano.pdf)
-[![LinkedIn](https://img.shields.io/static/v1?label=LinkedIn&message=Manuel%20L%C3%B3pez%20Serrano&color=0A66C2&style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manuel-l%C3%B3pez-serrano-28533025b/)
-[![Email](https://img.shields.io/static/v1?label=Email&message=Contacto&color=252930&style=for-the-badge&logo=gmail&logoColor=white)](mailto:mlopezserrano4@gmail.com)
+**[Portfolio · malose3.github.io](https://malose3.github.io/)** &nbsp;·&nbsp; **[Descargar CV (PDF)](https://malose3.github.io/assets/cv/CV-Manuel-Lopez-Serrano.pdf)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/manuel-l%C3%B3pez-serrano-28533025b/)** &nbsp;·&nbsp; **[mlopezserrano4@gmail.com](mailto:mlopezserrano4@gmail.com)**
 
 Llevo desde 2016 en la dirección técnica y coordinación operativa de un club de natación y estoy dando el paso al sector tecnológico (IT / IA).
 
