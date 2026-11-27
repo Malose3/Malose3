@@ -1,44 +1,49 @@
-### Hola <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px">
+### Hola, soy Manuel López Serrano
 
-![estrellas en GitHub](https://img.shields.io/github/stars/Malose3?style=social)
-![visitas al perfil](https://komarev.com/ghpvc/?username=Malose3&label=visitas&color=122761&style=flat)
+[![Portfolio](https://img.shields.io/badge/Portfolio-malose3.github.io-c2412d?style=for-the-badge)](https://malose3.github.io/)
+[![CV PDF](https://img.shields.io/badge/CV-Descargar%20PDF-1b4d6e?style=for-the-badge)](https://malose3.github.io/assets/cv/CV-Manuel-Lopez-Serrano.pdf)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Manuel%20L%C3%B3pez%20Serrano-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manuel-l%C3%B3pez-serrano-28533025b/)
+[![Email](https://img.shields.io/badge/Email-mlopezserrano4%40gmail.com-252930?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mlopezserrano4@gmail.com)
 
-Llevo casi diez años en la dirección técnica de un club de natación y estoy dando el paso al sector tecnológico.
+Llevo desde 2016 en la dirección técnica y coordinación operativa de un club de natación y estoy dando el paso al sector tecnológico (IT / IA).
 
-Defino qué hay que resolver, priorizo y pruebo. La IA me ayuda a generar buena parte del código, las pruebas y la documentación. Busco mi primera oportunidad junior, en remoto desde España.
+Defino qué problema operativo hay que resolver, priorizo, pruebo y despliego. Utilizo herramientas de IA para acelerar el desarrollo, las pruebas y la documentación, sin inflar experiencia: estos proyectos son propios y de aprendizaje, no experiencia profesional previa como programador.
 
-Estos proyectos son de aprendizaje. No son experiencia profesional previa como desarrollador.
-
-Portfolio de práctica: [manuel-lopez-serrano-portfolio.webflow.io](https://manuel-lopez-serrano-portfolio.webflow.io/)
-
----
-
-## 🏊‍♂️ Proyectos
-
-- 🏊 **[App Club Natación](https://github.com/Malose3/swim-club-case-study)** — PWA de gestión deportiva con React, TypeScript y Supabase. Hay caso de estudio, vídeo y una muestra de código. La aplicación y los datos siguen en privado.
-- 🤖 **[Claro](https://github.com/Malose3/claro-learning-companion)** — Prototipo de estudio con React, TypeScript y Gemini. Funciona en local; el alojamiento público está pendiente.
-- 📋 **[Registro de visitas](https://github.com/Malose3/Malose3/tree/main/examples/crm-workflow)** — Simulación en JavaScript con datos ficticios. Detecta duplicados y propone tareas para una revisión humana. No se conecta a un CRM real.
-
-Para revisar un proyecto en cinco minutos: **[guía para quien evalúa](https://github.com/Malose3/Malose3/blob/main/REVIEWER_GUIDE.md)**.
+Busco mi primera oportunidad en operaciones digitales, soporte técnico/funcional, automatización o desarrollo junior (**remoto desde España** o **híbrido/presencial zona Sax – Albacete**).
 
 ---
 
-## 🤝 Dónde encontrarme
+## Proyectos públicos
 
-<a href="https://www.linkedin.com/in/manuel-l%C3%B3pez-serrano-28533025b/"><img alt="LinkedIn de Manuel López Serrano" src="https://img.shields.io/badge/Manuel%20L%C3%B3pez%20Serrano-122761?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+- **[Portfolio web (`malose3.github.io`)](https://malose3.github.io/)** — Sitio estático en HTML, CSS y JavaScript sin librerías externas, con trayectoria interactiva, proyectos verificados y CV en PDF ([código](https://github.com/Malose3/Malose3.github.io)).
+- **[Aplicación de gestión deportiva (Caso de estudio)](https://github.com/Malose3/swim-club-case-study)** — PWA para entrenamientos, convocatorias, asistencia y marcas con React, TypeScript, Supabase y Vercel. Incluye caso de estudio y muestra técnica; el código y los datos reales siguen en privado.
+- **[Claro — Asistente de estudio con IA](https://github.com/Malose3/claro-learning-companion)** — Prototipo de aprendizaje con explicaciones breves, preguntas prácticas e historial de repaso en React, TypeScript y Gemini API (uso local; sin demo pública).
+- **[Automatización de registro de visitas CRM](https://github.com/Malose3/Malose3/tree/main/examples/crm-workflow)** — Simulación en JavaScript con datos ficticios que valida campos, detecta duplicados y propone tareas para revisión humana.
 
----
-
-## 🧰 Toolbox
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" width="48" height="48"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" alt="Supabase" width="48" height="48"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" width="48" height="48"/>
-
-Usadas en los proyectos, con apoyo de IA. No implican un dominio avanzado de cada una.
+Para revisar mi trabajo en cinco minutos: **[guía para quien evalúa](https://github.com/Malose3/Malose3/blob/main/REVIEWER_GUIDE.md)**.
 
 ---
 
-## 📈 GitHub
+## Herramientas y stack
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" width="38" height="38"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TypeScript" width="38" height="38"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" width="38" height="38"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" width="38" height="38"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" alt="Supabase" width="38" height="38"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitejs/vitejs-original.svg" alt="Vite" width="38" height="38"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS" width="38" height="38"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" width="38" height="38"/>
+</p>
+
+- **Uso práctico en proyectos (desarrollo asistido con IA):** React, TypeScript, Supabase, Vite, Tailwind CSS, Node.js, Git/GitHub, Vercel, PWA, Gemini API, Zod, Vitest y Playwright.
+- **Herramientas de IA y flujo de trabajo:** Cursor, Codex, OpenCode, Claude Code, Grok, Grok Bot y OpenBot.
+- **Base técnica y aprendizaje activo:** JavaScript, HTML/CSS, SQL básico, APIs REST (HTTP/JSON), Linux y Android / ADB (laboratorio personal en curso) · 1.º curso de DAW cursado en el IES Paco Mollá (2024) · Anthropic AI Fluency en curso (sin certificado).
+
+---
+
+## Actividad en GitHub
 
 [![racha de contribuciones](https://streak-stats.demolab.com?user=Malose3&theme=github-dark&hide_border=true)](https://git.io/streak-stats)
-
-[![lenguajes de los repositorios](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Malose3&theme=github_dark)](https://github.com/Malose3)
+[![lenguajes de los repositorios](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Malose3&theme=github-dark)](https://github.com/Malose3)
